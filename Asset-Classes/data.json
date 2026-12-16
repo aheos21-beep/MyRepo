@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15",
+  "updated": "2026-12-16",
   "horizon": "1-year",
   "assets": [
     {
@@ -8,12 +8,12 @@
       "cat": "Cash",
       "color": "#3fb950",
       "publisher": "Bank of Canada",
-      "r": 2.8,
+      "r": 2.9,
       "adj": 0.0,
-      "why": "1-year Government of Canada treasury bill yield is 2.79% as of 2026-11-11 (Bank of Canada Valet API). For cash the prevailing rate is the one-year return.",
-      "published": "2026-11-11",
-      "basis": "2.79%",
-      "nextUpdate": "2026-12-15",
+      "why": "1-year Government of Canada treasury bill yield is 2.94% as of 2026-12-09 (Bank of Canada Valet API). For cash the prevailing rate is the one-year return.",
+      "published": "2026-12-09",
+      "basis": "2.94%",
+      "nextUpdate": "2027-01-15",
       "posChange": "same"
     },
     {
@@ -22,16 +22,16 @@
       "cat": "Equity",
       "color": "#79c0ff",
       "publisher": "Analyst consensus via DVY",
-      "r": 2.8,
-      "rRaw": 12.1,
+      "r": 13.9,
+      "rRaw": 24.4,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 98 of 98 DVY holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -8.9% to 13.6%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +12.1%. 7 outlier(s) clipped.",
-      "published": "2026-11-12",
+      "why": "Weighted analyst consensus across 98 of 98 DVY holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans 0.8% to 30.2%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +24.4%. 9 outlier(s) clipped.",
+      "published": "2026-12-14",
       "basis": "98 holdings",
-      "lo": -8.9,
-      "hi": 13.6,
-      "nextUpdate": "2026-12-15",
-      "posChange": "down"
+      "lo": 0.8,
+      "hi": 30.2,
+      "nextUpdate": "2027-01-15",
+      "posChange": "up"
     },
     {
       "id": "intl-div",
@@ -39,16 +39,16 @@
       "cat": "Equity",
       "color": "#a5d6ff",
       "publisher": "Analyst consensus via IDV",
-      "r": 4.3,
-      "rRaw": 13.8,
+      "r": 11.3,
+      "rRaw": 21.4,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 72 of 100 IDV holdings (77% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -8.7% to 22.0%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +13.8%. 7 outlier(s) clipped.",
-      "published": "2026-11-13",
-      "basis": "72 holdings",
-      "lo": -8.7,
-      "hi": 22.0,
-      "nextUpdate": "2026-12-15",
-      "posChange": "same"
+      "why": "Weighted analyst consensus across 68 of 96 IDV holdings (77% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -5.4% to 27.8%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +21.4%. 6 outlier(s) clipped.",
+      "published": "2026-12-14",
+      "basis": "68 holdings",
+      "lo": -5.4,
+      "hi": 27.8,
+      "nextUpdate": "2027-01-15",
+      "posChange": "down"
     },
     {
       "id": "cad-reit",
@@ -56,15 +56,15 @@
       "cat": "Equity",
       "color": "#d2a8ff",
       "publisher": "Analyst consensus via XRE",
-      "r": 9.0,
-      "rRaw": 18.8,
+      "r": 6.1,
+      "rRaw": 15.6,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 10 of 10 XRE.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -0.1% to 18.8%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +18.8%.",
-      "published": "2026-11-15",
+      "why": "Weighted analyst consensus across 10 of 10 XRE.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -1.2% to 15.0%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +15.6%.",
+      "published": "2026-12-16",
       "basis": "10 holdings",
-      "lo": -0.1,
-      "hi": 18.8,
-      "nextUpdate": "2026-12-15",
+      "lo": -1.2,
+      "hi": 15.0,
+      "nextUpdate": "2027-01-15",
       "posChange": "down"
     },
     {
@@ -73,15 +73,15 @@
       "cat": "Equity",
       "color": "#a371f7",
       "publisher": "Analyst consensus via XLK",
-      "r": 37.3,
-      "rRaw": 49.1,
+      "r": 44.1,
+      "rRaw": 56.5,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 10 of 10 XLK holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans 3.7% to 70.2%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +49.1%.",
-      "published": "2026-11-15",
+      "why": "Weighted analyst consensus across 10 of 10 XLK holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans 12.7% to 92.9%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +56.5%.",
+      "published": "2026-12-16",
       "basis": "10 holdings",
-      "lo": 3.7,
-      "hi": 70.2,
-      "nextUpdate": "2026-12-15",
+      "lo": 12.7,
+      "hi": 92.9,
+      "nextUpdate": "2027-01-15",
       "posChange": "same"
     },
     {
@@ -90,15 +90,15 @@
       "cat": "Equity",
       "color": "#ffa657",
       "publisher": "Analyst consensus via XEG",
-      "r": 7.7,
-      "rRaw": 17.6,
+      "r": 20.7,
+      "rRaw": 31.8,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 10 of 10 XEG.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans 1.8% to 18.6%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +17.6%.",
-      "published": "2026-11-15",
-      "basis": "10 holdings",
-      "lo": 1.8,
-      "hi": 18.6,
-      "nextUpdate": "2026-12-15",
+      "why": "Weighted analyst consensus across 9 of 10 XEG.TO holdings (98% of fund weight): mean target plus income yield. Middle 80% of fund weight spans 10.8% to 37.1%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +31.8%.",
+      "published": "2026-12-16",
+      "basis": "9 holdings",
+      "lo": 10.8,
+      "hi": 37.1,
+      "nextUpdate": "2027-01-15",
       "posChange": "up"
     },
     {
@@ -107,16 +107,16 @@
       "cat": "Equity",
       "color": "#7ee787",
       "publisher": "Analyst consensus via XFN",
-      "r": -1.8,
-      "rRaw": 7.1,
+      "r": 11.7,
+      "rRaw": 21.8,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 10 of 10 XFN.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -9.3% to 5.4%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +7.1%.",
-      "published": "2026-11-15",
+      "why": "Weighted analyst consensus across 10 of 10 XFN.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans 7.0% to 13.1%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +21.8%.",
+      "published": "2026-12-16",
       "basis": "10 holdings",
-      "lo": -9.3,
-      "hi": 5.4,
-      "nextUpdate": "2026-12-15",
-      "posChange": "down"
+      "lo": 7.0,
+      "hi": 13.1,
+      "nextUpdate": "2027-01-15",
+      "posChange": "up"
     },
     {
       "id": "cad-util",
@@ -124,15 +124,15 @@
       "cat": "Equity",
       "color": "#56d364",
       "publisher": "Analyst consensus via ZUT",
-      "r": 2.9,
-      "rRaw": 12.3,
+      "r": -2.3,
+      "rRaw": 6.6,
       "adj": 0.094,
-      "why": "Weighted analyst consensus across 10 of 10 ZUT.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -5.9% to 15.4%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +12.3%.",
-      "published": "2026-11-15",
+      "why": "Weighted analyst consensus across 10 of 10 ZUT.TO holdings (100% of fund weight): mean target plus income yield. Middle 80% of fund weight spans -6.7% to 2.6%. Analyst targets discounted 9.4% for known sell-side optimism, so this is comparable with the non-analyst rows; unadjusted it is +6.6%.",
+      "published": "2026-12-16",
       "basis": "10 holdings",
-      "lo": -5.9,
-      "hi": 15.4,
-      "nextUpdate": "2026-12-15",
+      "lo": -6.7,
+      "hi": 2.6,
+      "nextUpdate": "2027-01-15",
       "posChange": "down"
     },
     {
@@ -141,12 +141,12 @@
       "cat": "Commodity",
       "color": "#f0883e",
       "publisher": "EIA Short-Term Energy Outlook",
-      "r": -25.8,
+      "r": -18.8,
       "adj": 0.0,
-      "why": "EIA Short-Term Energy Outlook projects West Texas Intermediate Crude Oil Price at 72.00 dollars per barrel in 2027-11, against 97.00 in 2026-11.",
-      "published": "2026-11",
-      "basis": "97.00 dollars per barrel",
-      "nextUpdate": "2026-12-15",
+      "why": "EIA Short-Term Energy Outlook projects West Texas Intermediate Crude Oil Price at 69.00 dollars per barrel in 2027-12, against 85.00 in 2026-12.",
+      "published": "2026-12",
+      "basis": "85.00 dollars per barrel",
+      "nextUpdate": "2027-01-15",
       "posChange": "same"
     },
     {
@@ -155,13 +155,13 @@
       "cat": "Commodity",
       "color": "#ffa198",
       "publisher": "EIA Short-Term Energy Outlook",
-      "r": 27.6,
+      "r": 19.5,
       "adj": 0.0,
-      "why": "EIA Short-Term Energy Outlook projects Natural Gas Henry Hub Spot Price ($/mmBtu) at 3.40 dollars per million Btu in 2027-11, against 2.66 in 2026-11.",
-      "published": "2026-11",
-      "basis": "2.66 dollars per million Btu",
-      "nextUpdate": "2026-12-15",
-      "posChange": "up"
+      "why": "EIA Short-Term Energy Outlook projects Natural Gas Henry Hub Spot Price ($/mmBtu) at 3.73 dollars per million Btu in 2027-12, against 3.12 in 2026-12.",
+      "published": "2026-12",
+      "basis": "3.12 dollars per million Btu",
+      "nextUpdate": "2027-01-15",
+      "posChange": "down"
     },
     {
       "id": "cad-re",
@@ -175,7 +175,7 @@
       "published": "2026-10-16",
       "basis": "681,681 CAD",
       "nextUpdate": "2027-01-16",
-      "posChange": "down"
+      "posChange": "same"
     },
     {
       "id": "potash",
@@ -234,68 +234,7 @@
       "posChange": "same"
     }
   ],
-  "sources": [
-    {
-      "title": "CREA Revises Resale Housing Market Forecast",
-      "url": "https://www.crea.ca/housing-market-stats/canadian-housing-market-stats/quarterly-forecasts/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA",
-      "url": "https://www.crea.ca/media-hub/news/crea-downgrades-resale-housing-market-forecast-amid-tariff-uncertainty-and-economic-uncertainty/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA",
-      "url": "https://www.crea.ca/media-hub/news/crea-downgrades-resale-housing-market-forecast-amid-tariff-uncertainty-and-economic-uncertainty-3/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA Revises 2026 Housing Market Forecast - Coverings",
-      "url": "https://coveringscanada.ca/crea-revises-2026-housing-market-forecast/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "Here’s what the CREA now estimates the average Canadian home will sell for",
-      "url": "https://www.bnnbloomberg.ca/business/real-estate/2026/04/16/crea-lowers-home-sales-forecast-for-2026-amid-shaky-economic-start-to-year/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA Updates Resale Housing Market Forecast for 2026 and 2027",
-      "url": "https://static1.squarespace.com/static/5a171b1fbe42d6a948635e33/t/69de0a9ee470e07e359b56ef/1776159390738/2026_01_CREA_RE_Forecast.pdf",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA lowers home sales forecast for 2026 amid 'shaky' economic start to year - Business in Vancouver",
-      "url": "https://www.biv.com/news/crea-lowers-home-sales-forecast-for-2026-amid-shaky-economic-start-to-year-12149757",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA Cuts 2026 Home Sales Forecast Again — BigGo Finance",
-      "url": "https://finance.biggo.com/news/ad185fe8-8c9b-4987-b833-c294798301b4",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA",
-      "url": "https://www.crea.ca/media-hub/news/crea-updates-resale-housing-market-forecasts-for-2025-2026/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    },
-    {
-      "title": "CREA lowers home sales forecast for 2026 amid 'shaky' economic start to year",
-      "url": "https://www.advisor.ca/economy/economic-indicators/crea-lowers-home-sales-forecast-for-2026-amid-shaky-economic-start-to-year/",
-      "assetId": "cad-re",
-      "assetName": "CREA quarterly housing market forecast"
-    }
-  ],
-  "lastRunCostUsd": 0.03,
+  "sources": [],
+  "lastRunCostUsd": 0.0,
   "staleAssetIds": []
 }

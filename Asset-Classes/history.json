@@ -99,6 +99,26 @@
         "copper": 14,
         "oil": 15
       }
+    },
+    {
+      "date": "2026-12-16",
+      "ranks": {
+        "us-tech": 1,
+        "cad-energy": 2,
+        "natgas": 3,
+        "us-div": 4,
+        "cad-fin": 5,
+        "intl-div": 6,
+        "cad-reit": 7,
+        "hisa": 8,
+        "nickel": 9,
+        "cad-re": 10,
+        "cad-util": 11,
+        "aluminium": 12,
+        "potash": 13,
+        "copper": 14,
+        "oil": 15
+      }
     }
   ]
 }
